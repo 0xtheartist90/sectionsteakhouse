@@ -144,9 +144,9 @@ const Page = () => (
             <div aria-hidden className='mask-shapes bg-salmon-deep absolute inset-0' />
             <div className='text-cream relative flex flex-col justify-end px-5 pt-28 pb-10 md:px-10 lg:pt-32 lg:pr-12 lg:pb-14 lg:pl-[max(2.5rem,calc((100vw-80rem)/2+2.5rem))]'>
                 <div className='rise'>
-                    <p className='label text-marigold'>Steakhouse & Supper Club · Unionville</p>
+                    <p className='label text-marigold'>Steakhouse and Supper Club · Unionville, Markham</p>
                     <h1 className='font-display mt-5 text-[clamp(2.6rem,4.9vw,5.4rem)] leading-[0.92] font-extrabold tracking-tight uppercase'>
-                        Prime cuts.
+                        Prime steaks.
                         <br />
                         Cold martinis.
                         <br />

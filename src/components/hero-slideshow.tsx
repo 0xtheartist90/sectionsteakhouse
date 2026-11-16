@@ -4,12 +4,12 @@ import { useEffect, useState } from 'react';
 
 import { responsive } from '@/lib/responsive';
 
-// The strongest shots only: three dishes plus the restaurant's own professional cocktail photos.
+// Steak first, then the burger, an old fashioned and caviar.
 const SLIDES = [
+    { src: '/images/steak-dinner.jpg', alt: 'Steak with hand-cut fries and a Caesar salad', caption: 'Prime Steaks' },
+    { src: '/images/sliced-steak.jpg', alt: 'Sliced steak with fries and sides', caption: "Butcher's Counter" },
     { src: '/images/cheeseburger.jpg', alt: 'The prime rib cheeseburger', caption: 'Prime Rib Cheeseburger' },
     { src: '/images/old-fashioned.jpg', alt: 'An old fashioned over a clear block of ice', caption: 'Old Fashioneds' },
-    { src: '/images/steak-dinner.jpg', alt: 'Steak with hand-cut fries and a Caesar salad', caption: "Butcher's Counter" },
-    { src: '/images/cocktail-leaf.jpg', alt: 'A stirred cocktail with a single leaf', caption: 'Stirred Cocktails' },
     { src: '/images/caviar-bites.jpg', alt: 'Crispy potato bites with crème fraîche and caviar', caption: 'Caviar & Crème Fraîche' }
 ];
 
@@ -68,3 +68,4 @@ const HeroSlideshow = ({ className = '' }: { className?: string }) => {
 };
 
 export default HeroSlideshow;
+
